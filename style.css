@@ -1,0 +1,167 @@
+/* =====================
+   GLOBAL
+===================== */
+body {
+    font-family: 'Segoe UI', 'Prompt', sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+img {
+    object-fit: cover;
+}
+
+.desc {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.7;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+.navbar {
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #0d6efd !important;
+}
+
+.nav-link {
+    font-weight: 500;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #0d6efd !important;
+    transform: translateY(-2px);
+}
+
+/* =====================
+   CAROUSEL
+===================== */
+.carousel img {
+    height: 460px;
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+@media (max-width: 768px) {
+    .carousel img {
+        height: 260px;
+    }
+}
+
+/* =====================
+   HERO TITLE
+===================== */
+.hero-title {
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #0d6efd;
+}
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.2rem;
+    }
+}
+
+/* =====================
+   SECTION TITLE
+===================== */
+.news-title {
+    font-weight: 800;
+    margin-bottom: 25px;
+    position: relative;
+    display: inline-block;
+}
+
+.news-title::after {
+    content: "";
+    position: absolute;
+    width: 60%;
+    height: 4px;
+    background: linear-gradient(90deg,#0d6efd,#66b2ff);
+    bottom: -8px;
+    left: 0;
+    border-radius: 20px;
+}
+
+/* =====================
+   TRAVEL SECTION
+===================== */
+#travel img {
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* =====================
+   CARDS
+===================== */
+.card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.4s;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.card img {
+    height: 170px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 45px rgba(0,0,0,0.18);
+}
+
+.card-body h6 {
+    font-weight: 700;
+}
+
+.card iframe {
+    border-radius: 14px;
+}
+
+/* =====================
+   MAP IFRAME
+===================== */
+iframe {
+    border: none;
+}
+
+/* =====================
+   HIGHLIGHT
+===================== */
+#highlight img {
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+    margin-top: 80px;
+    padding: 25px;
+    text-align: center;
+    font-size: 0.85rem;
+    background: #0d6efd;
+    color: #fff;
+}
+
+/* =====================
+   AOS FIX
+===================== */
+[data-aos] {
+    overflow: hidden;
+}
